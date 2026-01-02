@@ -1,0 +1,5 @@
+venv/
+firebase_key.json
+google-services.json
+__pycache__/
+*.pyc
